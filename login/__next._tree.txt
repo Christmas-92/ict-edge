@@ -1,4 +1,4 @@
-:HL["/ict-edge/_next/static/css/8caf1332235681b2.css","style"]
+:HL["/_next/static/css/8caf1332235681b2.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"login","h":96,"c":"$Q2"}]]
-0:{"b":"cEpQrIubqlkt33WrfgLh4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"v2U1JmB_XiuSeRLzzt9D4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
