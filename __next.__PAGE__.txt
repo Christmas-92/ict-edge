@@ -3,20 +3,20 @@
 3:I[4700,[],""]
 7:I[2039,[],"ClientPageRoot"]
 8:"static/chunks/b6cb9b24-ab44bbe948f42ec2.js"
-9:"static/chunks/232-750d53344076a84a.js"
-a:"static/chunks/579-8ea3f3a6e4a09ca2.js"
-b:"static/chunks/app/page-96dae6abbfb4b125.js"
-c:I[3955,["363","$8","232","$9","579","$a","974","$b"],"default"]
+9:"static/chunks/13-c1fc26edf833fee4.js"
+a:"static/chunks/322-9ea52d32f51ce80e.js"
+b:"static/chunks/app/page-31b41344f6d0dc92.js"
+c:I[3955,["363","$8","13","$9","322","$a","974","$b"],"default"]
 f:I[9199,[],"OutletBoundary"]
 10:"$Sreact.suspense"
 13:"ViewportBoundary"
 14:I[9199,[],"$13"]
 15:"MetadataBoundary"
 16:I[9199,[],"$15"]
-:HL["/_next/static/css/8caf1332235681b2.css","style"]
+:HL["/_next/static/css/3c779bf3c19ee06b.css","style"]
 5:X
 6:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L7",null,{"Component":"$c","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@d","$@e"]}}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$5"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/8caf1332235681b2.css","precedence":"next"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ICT EDGE | Trading Intelligence"}],["$","meta","1",{"name":"description","content":"SMC/ICT Trading Journal, Academy und KI-Analyse"}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$5"}},"a":"$@18","u":"$@19","b":"v2U1JmB_XiuSeRLzzt9D4"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/3c779bf3c19ee06b.css","precedence":"next"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ICT EDGE | Trading Intelligence"}],["$","meta","1",{"name":"description","content":"SMC/ICT Trading Journal, Academy und KI-Analyse"}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$5"}},"a":"$@18","u":"$@19","b":"CEHTT6iC6iaV6nJkH2y1z"}
 d:{}
 e:"$6:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 11:null
